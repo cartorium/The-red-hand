@@ -1,0 +1,49 @@
+{
+  "id": "the-red-hand",
+  "title": "The Red Hand",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>\"So, you heard about the Red Hand? Look, it ain't pretty. </p><p>Don't expect comfort, expect cheap ale and shifty eyes... </p><p>But if you're desperate, or just plain mad, that noticeboard outside is usually crawling with the kind of work the good folk pretend doesn't exist.</p><p>Follow us on Patreon for Free! 4k and Grid Versions available there: <a href=\"https://www.patreon.com/Cartorium\">https://www.patreon.com/Cartorium</a></p>",
+  "authors": [
+    {
+      "name": "Cartorium",
+      "url": "https://www.patreon.com/Cartorium",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/cartorium/The-red-hand",
+  "manifest": "https://raw.githubusercontent.com/cartorium/The-red-hand/main/module.json",
+  "download": "https://github.com/cartorium/The-red-hand/releases/latest/download/the-red-hand.zip",
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "pack-1",
+      "label": "Pack 1",
+      "path": "packs/pack-1",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "pack-2",
+      "label": "Pack 2",
+      "path": "packs/pack-2",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ]
+}
